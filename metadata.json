@@ -1,0 +1,6 @@
+{
+  "name": "Bermuda Blitz — Low-Poly Battle Royale",
+  "description": "A fast-paced low-poly 3D Battle Royale shooter on a tropical island with parachute drops, Gloo Walls, shrinking safe zone, and smart AI bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
